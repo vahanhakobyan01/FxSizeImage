@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\SimplifiedImageFx\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A900C09-2C61-4F7E-A80C-CF4BC6EEB8D4}|..\\SimplifiedImageFx\\SimplifiedImageFx\\SimplifiedImageFx..csproj|c:\\users\\user\\source\\repos\\simplifiedimagefx\\simplifiedimagefx\\imagefx_\\resizeeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A900C09-2C61-4F7E-A80C-CF4BC6EEB8D4}|..\\SimplifiedImageFx\\SimplifiedImageFx\\SimplifiedImageFx..csproj|solutionrelative:simplifiedimagefx\\imagefx_\\resizeeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A900C09-2C61-4F7E-A80C-CF4BC6EEB8D4}|..\\SimplifiedImageFx\\SimplifiedImageFx\\SimplifiedImageFx..csproj|c:\\users\\user\\source\\repos\\simplifiedimagefx\\simplifiedimagefx\\imagefx_\\processingengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A900C09-2C61-4F7E-A80C-CF4BC6EEB8D4}|..\\SimplifiedImageFx\\SimplifiedImageFx\\SimplifiedImageFx..csproj|solutionrelative:simplifiedimagefx\\imagefx_\\processingengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A900C09-2C61-4F7E-A80C-CF4BC6EEB8D4}|..\\SimplifiedImageFx\\SimplifiedImageFx\\SimplifiedImageFx..csproj|c:\\users\\user\\source\\repos\\simplifiedimagefx\\simplifiedimagefx\\imagefx_\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A900C09-2C61-4F7E-A80C-CF4BC6EEB8D4}|..\\SimplifiedImageFx\\SimplifiedImageFx\\SimplifiedImageFx..csproj|solutionrelative:simplifiedimagefx\\imagefx_\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A900C09-2C61-4F7E-A80C-CF4BC6EEB8D4}|..\\SimplifiedImageFx\\SimplifiedImageFx\\SimplifiedImageFx..csproj|c:\\users\\user\\source\\repos\\simplifiedimagefx\\simplifiedimagefx\\imagefx_\\ieffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A900C09-2C61-4F7E-A80C-CF4BC6EEB8D4}|..\\SimplifiedImageFx\\SimplifiedImageFx\\SimplifiedImageFx..csproj|solutionrelative:simplifiedimagefx\\imagefx_\\ieffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProcessingEngine.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SimplifiedImageFx\\SimplifiedImageFx\\ImageFx_\\ProcessingEngine.cs",
+              "RelativeDocumentMoniker": "SimplifiedImageFx\\ImageFx_\\ProcessingEngine.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SimplifiedImageFx\\SimplifiedImageFx\\ImageFx_\\ProcessingEngine.cs",
+              "RelativeToolTip": "SimplifiedImageFx\\ImageFx_\\ProcessingEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:53:29.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResizeEffect.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SimplifiedImageFx\\SimplifiedImageFx\\ImageFx_\\ResizeEffect.cs",
+              "RelativeDocumentMoniker": "SimplifiedImageFx\\ImageFx_\\ResizeEffect.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SimplifiedImageFx\\SimplifiedImageFx\\ImageFx_\\ResizeEffect.cs",
+              "RelativeToolTip": "SimplifiedImageFx\\ImageFx_\\ResizeEffect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:51:27.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IEffect.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SimplifiedImageFx\\SimplifiedImageFx\\ImageFx_\\IEffect.cs",
+              "RelativeDocumentMoniker": "SimplifiedImageFx\\ImageFx_\\IEffect.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SimplifiedImageFx\\SimplifiedImageFx\\ImageFx_\\IEffect.cs",
+              "RelativeToolTip": "SimplifiedImageFx\\ImageFx_\\IEffect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:48:23.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SimplifiedImageFx\\SimplifiedImageFx\\ImageFx_\\Image.cs",
+              "RelativeDocumentMoniker": "SimplifiedImageFx\\ImageFx_\\Image.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SimplifiedImageFx\\SimplifiedImageFx\\ImageFx_\\Image.cs",
+              "RelativeToolTip": "SimplifiedImageFx\\ImageFx_\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:47:22.619Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
